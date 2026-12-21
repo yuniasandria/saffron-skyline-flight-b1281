@@ -30,3 +30,9 @@ directory and writes `dossier.json` via `vendor/makefun-game.ts`.
 Locally: `mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts`.
 
 MIT licensed. Original code, art and names.
+
+![make.fun](https://make.fun/badge/best-flight-game-20261220-1200.svg)
+![rank](https://make.fun/badge/best-flight-game-20261220-1200/yuniasandria/saffron-skyline-flight-b1281/rank.svg)
+![reward](https://make.fun/badge/best-flight-game-20261220-1200/yuniasandria/saffron-skyline-flight-b1281/reward.svg)
+
+Bounty: https://make.fun/c/best-flight-game-20261220-1200
