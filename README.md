@@ -35,4 +35,4 @@ MIT licensed. Original code, art and names.
 ![rank](https://make.fun/badge/best-flight-game-20261220-1200/yuniasandria/saffron-skyline-flight-b1281/rank.svg)
 ![reward](https://make.fun/badge/best-flight-game-20261220-1200/yuniasandria/saffron-skyline-flight-b1281/reward.svg)
 
-Bounty: https://make.fun/bounty/best-flight-game-20261220-1200
+[Make the best flight game on make.fun](https://make.fun/bounty/best-flight-game-20261220-1200)
